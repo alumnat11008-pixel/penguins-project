@@ -1,0 +1,14 @@
+name: penguins-project
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=1.24.4
+  - pandas
+  - scikit-learn=1.3.2
+  - seaborn
+  - jupyter
+  - pip:
+      - flask
+      - requests
